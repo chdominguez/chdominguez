@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://templecompute.com"><img src="https://img.shields.io/badge/Temple%20Compute-founder-111?style=flat-square" /></a>
   <a href="https://linkedin.com/in/chrisdomdal"><img src="https://img.shields.io/badge/LinkedIn-chrisdomdal-0A66C2?style=flat-square&logo=linkedin" /></a>
-  <a href="mailto:christian.99dominguez@gmail.com"><img src="https://img.shields.io/badge/email-christian.99dominguez-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:info@templecompute.com"><img src="https://img.shields.io/badge/email-info%40templecompute.com-EA4335?style=flat-square" /></a>
   <img src="https://img.shields.io/badge/📍-Barcelona-555?style=flat-square" />
 </p>
 
